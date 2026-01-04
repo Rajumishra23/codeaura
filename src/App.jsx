@@ -12,7 +12,7 @@ import WhyChooseCodeAura from "./components/WhyChooseCodeaura";
 
 // Pages 
 import Pricing from "./pages/Pricing";
-import Showcase from "./pages/showcase";
+import Showcase from "./pages/Showcase";
 import ContactPage from "./pages/ContactPage";
 import TemplatesPage from "./pages/TemplatesPage";
 import Login from "./pages/Login";
